@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login - Community Union Project</title>
+  <link rel="stylesheet" href="Styling_AdminLogin.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Welcome Admin</h1>
+    <p class="subtitle">We are glad to see you again</p>
+
+    <form action="HomePage_Admin.html" method="post">
+      <input type="text" name="admin_id" placeholder="Enter Admin-ID" required />
+      <input type="password" name="admin_password" placeholder="Enter Admin Password" required />
+
+      <p class="forgot-link">
+        <a href="Reset_Password.html?role=admin">Forgot your Password? Click Here</a>
+      </p>
+
+      <div class="button-group">
+        <button type="submit" class="btn">Log In</button>
+        <a href="Main.html" class="btn back">Back</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>

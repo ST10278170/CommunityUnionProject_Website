@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Registration - Community Union Project</title>
+  <link rel="stylesheet" href="Styling_RegUser.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Registration for User</h1>
+
+   <form action="Sign_User.html?registered=success" method="post">
+  <input type="text" name="name" placeholder="Name" required />
+  <input type="text" name="surname" placeholder="Surname" required />
+  <input type="text" name="contact" placeholder="Contact Information" required />
+
+  <select name="location" required>
+    <option value="" disabled selected>Select Location</option>
+    <option value="johannesburg">Johannesburg</option>
+    <option value="cape-town">Cape Town</option>
+    <option value="durban">Durban</option>
+    <option value="pretoria">Pretoria</option>
+  </select>
+
+  <input type="password" name="password" placeholder="Password" required />
+
+  <button type="submit" class="btn primary">Register</button>
+</form>
+
+
+    <p class="login-link">
+      Already have an account?
+      <a href="Sign_User.html">Log in</a>
+    </p>
+  </div>
+</body>
+</html>

@@ -1,0 +1,162 @@
+/* Base Reset and Typography */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to bottom right, #3a0d5d, #7a3fa1);
+  color: white;
+  line-height: 1.6;
+}
+
+/* Container Layout */
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 80px); /* Leaves space for footer */
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Header Section */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+h1 {
+  font-size: 2.8rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+/* Main Layout */
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 40px;
+  width: 100%;
+}
+
+/* Left Panel */
+.left-panel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 300px;
+}
+
+.phoenix {
+  max-width: 80%;
+  height: auto;
+  border: 2px solid white;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.2);
+}
+
+/* Right Panel */
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Auth Sections */
+.auth-section h2 {
+  font-size: 1.4rem;
+  margin-bottom: 10px;
+}
+
+.button-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+/* Button Styling */
+a > button,
+.btn {
+  background-color: #1e90ff;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  width: 100%;
+  max-width: 200px;
+  text-align: center;
+}
+
+a > button:hover,
+.btn:hover {
+  background-color: #0f6cd1;
+  transform: scale(1.02);
+}
+
+/* Footer Styling */
+.footer {
+  text-align: center;
+  padding: 30px 20px;
+  font-size: 1rem;
+  color: #f0f0f0;
+  background: transparent;
+  margin-top: auto;
+}
+
+.footer hr {
+  width: 80%;
+  border: none;
+  height: 1px;
+  background-color: rgba(255, 255, 255, 0.2);
+  margin-bottom: 20px;
+}
+
+.footer .copyright {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #e0e0e0;
+}
+
+.footer .tagline-footer {
+  font-style: italic;
+  font-weight: 400;
+  color: #dcd6f7;
+}
+
+.footer .highlight {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 768px) {
+  main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .right-panel,
+  .left-panel {
+    width: 100%;
+    text-align: center;
+  }
+
+  .button-group {
+    align-items: center;
+  }
+}

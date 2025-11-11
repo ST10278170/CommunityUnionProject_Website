@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Agent Sign In - Community Union Project</title>
+  <link rel="stylesheet" href="Styling_SignFA.css" />
+</head>
+<body>
+  <div class="form-container">
+
+    <!-- Success banner (hidden by default, shown if redirected after registration) -->
+    <div id="success-banner" class="banner" style="display:none;">
+      🎉 Registration successful — please log in to continue.
+    </div>
+
+    <h1>Welcome Field Agents</h1>
+    <p class="subtitle">We are glad to see you again</p>
+
+    <form action="HomePage_FieldAgent.html" method="post">
+      <select name="ngo" required>
+        <option value="" disabled selected>Choose Associated NGO</option>
+        <option value="ngo1">NGO One</option>
+        <option value="ngo2">NGO Two</option>
+        <option value="ngo3">NGO Three</option>
+      </select>
+
+      <input type="text" name="agentid" placeholder="Enter Agent ID Number" required />
+      <input type="password" name="password" placeholder="Enter your Password" required />
+
+      <p class="forgot-link">
+        <a href="Reset_Password.html">Forgot your Password? Click Here</a>
+      </p>
+
+      <!-- Log In button -->
+      <button type="submit" class="btn primary">Log In</button>
+    </form>
+
+    <div class="register-link">
+      <p class="prompt-text">Don’t Have An Account?</p>
+      <div class="button-row">
+        <!-- Register button -->
+        <a href="Reg_FA.html" class="btn primary">Register</a>
+        <!-- Back button -->
+        <a href="Main.html" class="btn secondary">Back</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Script to show banner if redirected after registration -->
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    if (params.get("registered") === "success") {
+      document.getElementById("success-banner").style.display = "block";
+    }
+  </script>
+</body>
+</html>

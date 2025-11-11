@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGO/NPO Registration - Community Union Project</title>
+  <link rel="stylesheet" href="Styling_RegNGO.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Registration for NGO/NPO’s</h1>
+
+    <!-- Redirects directly to Sign_NGO.html with success flag -->
+    <form action="Sign_NGO.html?registered=success" method="post" enctype="multipart/form-data">
+      <input type="text" name="orgname" placeholder="Enter Name of NGO/NPO" required />
+      <input type="text" name="regnumber" placeholder="Enter Registration Number" required />
+      <input type="text" name="ngonumber" placeholder="Enter NGO Number (Tax Exemption)" required />
+      <input type="password" name="password" placeholder="Enter your Password" required />
+
+      <label for="foundation">Foundation Documents:</label>
+      <input type="file" id="foundation" name="foundation_docs" accept=".pdf,.doc,.docx" />
+
+      <label for="financials">Annual Financial Statements:</label>
+      <input type="file" id="financials" name="financial_statements" accept=".pdf,.doc,.docx" />
+
+      <label for="photos">NGO/NPO Photos:</label>
+      <input type="file" id="photos" name="org_photos" accept="image/*" />
+
+      <div class="file-actions">
+        <button type="reset" class="delete">Clear Files</button>
+      </div>
+
+      <!-- Register button -->
+      <button type="submit" class="btn primary">Register</button>
+    </form>
+
+    <p class="login-link">
+      Already have an account?
+      <a href="Sign_NGO.html">Log in</a>
+    </p>
+  </div>
+</body>
+</html>

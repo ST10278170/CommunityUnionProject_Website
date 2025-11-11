@@ -1,0 +1,154 @@
+/* General Page Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000000;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Form Container */
+.form-container {
+  background: #111111;
+  padding: 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin: 60px auto;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+/* Title */
+.form-container h1 {
+  color: #00bfff;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1rem;
+  color: #f0f0f0;
+  margin-bottom: 25px;
+}
+
+/* Input Fields & Dropdowns */
+.form-container input,
+.form-container select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Forgot Password Link */
+.forgot-link {
+  margin: 10px 0;
+  font-size: 0.95rem;
+}
+
+.forgot-link a {
+  color: #00bfff;
+  text-decoration: none;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+}
+
+/* Log In Button */
+.btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 15px;
+  background-color: #00bfff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #009acd;
+  transform: scale(1.02);
+}
+
+/* Register Link */
+.register-link {
+  margin-top: 20px;
+  font-size: 0.95rem;
+}
+
+.register-link a {
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+/* Shared button base */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 150px;
+  padding: 12px 28px;
+  height: 48px;
+  border-radius: 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  border: none;
+  box-sizing: border-box;
+  transition: background-color 0.2s ease, transform 0.15s ease, box-shadow 0.2s ease;
+  color: #ffffff;   /* force pure white text globally */
+}
+
+/* Primary buttons (Log In / Register) */
+.btn.primary {
+  background-color: #00bfff;
+  box-shadow: 0 6px 18px rgba(0, 191, 255, 0.16);
+  color: #ffffff;   /* ensure white text */
+}
+
+.btn.primary:hover {
+  background-color: #009acd;
+  transform: translateY(-2px);
+  color: #ffffff;   /* keep white text on hover */
+}
+
+/* Secondary button (Back) */
+.btn.secondary {
+  background-color: #555555;
+  box-shadow: 0 6px 18px rgba(85, 85, 85, 0.12);
+  color: #ffffff;   /* ensure white text */
+}
+
+.btn.secondary:hover {
+  background-color: #333333;
+  transform: translateY(-2px);
+  color: #ffffff;   /* keep white text on hover */
+}
+
+.banner {
+  background-color: #00bfff;   /* cyan to match brand */
+  color: #ffffff;              /* pure white text */
+  padding: 14px 18px;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  font-weight: 700;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 191, 255, 0.25);
+  letter-spacing: 0.5px;
+}

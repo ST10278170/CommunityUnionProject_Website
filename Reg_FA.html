@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Agent Registration - Community Union Project</title>
+  <link rel="stylesheet" href="Styling_RegFA.css" />
+</head>
+<body>
+  <div class="form-container">
+    <h1>Registration for Field Agent</h1>
+
+    <!-- Redirects directly to Sign_FA.html with success flag -->
+    <form action="Sign_FA.html?registered=success" method="post" enctype="multipart/form-data">
+      <input type="text" name="fullname" placeholder="Enter your Name & Surname" required />
+      <input type="text" name="contact" placeholder="Enter your Contact" required />
+      <input type="text" name="idnumber" placeholder="Enter SA Identity Number" required />
+      <input type="text" name="agentid" placeholder="Enter Agent ID Number" required />
+      <input type="password" name="password" placeholder="Enter your Password" required />
+
+      <select name="location" required>
+        <option value="" disabled selected>Select Location</option>
+        <option value="johannesburg">Johannesburg</option>
+        <option value="cape-town">Cape Town</option>
+        <option value="durban">Durban</option>
+        <option value="pretoria">Pretoria</option>
+      </select>
+
+      <!-- File Uploads -->
+      <label for="employment">Employment Letter:</label>
+      <input type="file" id="employment" name="employment_letter" accept=".pdf,.doc,.docx,.jpg,.png" />
+
+      <label for="photo">Agent’s Photo:</label>
+      <input type="file" id="photo" name="agent_photo" accept="image/*" />
+
+      <!-- Reset button clears all fields including file inputs -->
+      <div class="file-actions">
+        <button type="reset" class="delete">Clear Files</button>
+      </div>
+
+      <!-- Register button -->
+      <button type="submit" class="btn primary">Register</button>
+    </form>
+
+    <p class="login-link">
+      Already have an account?
+      <a href="Sign_FA.html">Log in</a>
+    </p>
+  </div>
+</body>
+</html>

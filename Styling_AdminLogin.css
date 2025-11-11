@@ -1,0 +1,100 @@
+/* General Page Styling */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #000000;
+  color: white;
+  min-height: 100vh;
+}
+
+/* Form Container */
+.form-container {
+  background: #111111;
+  padding: 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 450px;
+  margin: 60px auto;
+  text-align: center;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.2);
+}
+
+/* Title */
+.form-container h1 {
+  color: #00bfff;
+  margin-bottom: 10px;
+  font-size: 2rem;
+}
+
+/* Subtitle */
+.subtitle {
+  font-size: 1rem;
+  color: #f0f0f0;
+  margin-bottom: 25px;
+}
+
+/* Input Fields */
+.form-container input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+/* Forgot Password Link */
+.forgot-link {
+  margin: 10px 0 20px;
+  font-size: 0.95rem;
+}
+
+.forgot-link a {
+  color: #00bfff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.forgot-link a:hover {
+  text-decoration: underline;
+  color: #009acd;
+}
+
+/* Button Group */
+.button-group {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* Buttons */
+.btn {
+  flex: 1;
+  padding: 14px;
+  background-color: #00bfff;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #009acd;
+  transform: scale(1.02);
+}
+
+/* Back Button Styling */
+.btn.back {
+  background-color: #555555;
+}
+
+.btn.back:hover {
+  background-color: #333333;
+}

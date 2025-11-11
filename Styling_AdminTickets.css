@@ -1,0 +1,106 @@
+.admin-container {
+  max-width: 960px;
+  margin: auto;
+  padding: 32px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #1a1a1a;
+}
+
+.subtitle {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.ticket-card {
+  background-color: #ECEFF1; /* Light slate grey */
+  border-left: 6px solid #007acc;
+  padding: 20px 24px;
+  margin-bottom: 28px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  color: #1a1a1a; /* Uniform text color */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.ticket-card h2 {
+  margin-top: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.ticket-card p {
+  margin: 6px 0;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.ticket-card .status,
+.ticket-card .priority,
+.ticket-card .date,
+.ticket-card .description {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.ticket-card .description {
+  margin-top: 12px;
+  line-height: 1.5;
+}
+
+.ticket-card .actions {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ticket-card .actions button {
+  padding: 8px 14px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  color: #fff;
+}
+
+.ticket-card .actions button:hover {
+  opacity: 0.9;
+}
+
+/* Action buttons (colors preserved for clarity) */
+.ticket-card .actions button.resolve     { background-color: #28a745; }
+.ticket-card .actions button.edit        { background-color: #ffc107; color: #212529; }
+.ticket-card .actions button.comment     { background-color: #fd7e14; }
+.ticket-card .actions button.escalate    { background-color: #dc3545; }
+.ticket-card .actions button.close       { background-color: #343a40; }
+.ticket-card .actions button.reopen      { background-color: #20c997; }
+.ticket-card .actions button.print       { background-color: #6c757d; }
+.ticket-card .actions button.export      { background-color: #007bff; }
+.ticket-card .actions button.notify      { background-color: #6610f2; }
+.ticket-card .actions button.archive     { background-color: #adb5bd; color: #212529; }
+.ticket-card .actions button.follow      { background-color: #198754; }
+.ticket-card .actions button.unfollow    { background-color: #ffc107; color: #212529; }
+.ticket-card .actions button.merge       { background-color: #0d6efd; }
+.ticket-card .actions button.split       { background-color: #fd7e14; }
+.ticket-card .actions button.delete      { background-color: #ff4d4d; }
+.ticket-card .actions button.assign      { background-color: #6f42c1; }
+.ticket-card .actions button.view        { background-color: #17a2b8; }
+
+
+.btn.primary {
+  background-color: #007acc;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-block;
+}
+.btn.primary:hover {
+  background-color: #005f99;
+}
+
